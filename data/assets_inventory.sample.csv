@@ -1,0 +1,13 @@
+hostname,ip_address,operating_system,environment,internet_facing,owner,criticality,vendor,product,version
+web-prod-01,10.20.0.11,Ubuntu 22.04,production,true,Platform,high,apache,log4j,2.14.1
+web-prod-01,10.20.0.11,Ubuntu 22.04,production,true,Platform,high,vmware,spring_framework,5.3.17
+web-prod-01,10.20.0.11,Ubuntu 22.04,production,true,Platform,high,nginx,nginx,1.24.0
+web-prod-02,10.20.0.12,Ubuntu 22.04,production,true,Platform,high,apache,log4j,2.17.1
+web-prod-02,10.20.0.12,Ubuntu 22.04,production,true,Platform,high,vmware,spring_framework,5.3.22
+app-dev-01,10.20.1.21,Debian 12,development,false,Platform,low,apache,log4j,2.14.1
+fin-db-01,10.20.2.31,RHEL 9,production,false,Finance,critical,postgresql,postgresql,14.9
+fin-db-01,10.20.2.31,RHEL 9,production,false,Finance,critical,apache,log4j,2.13.0
+mail-gw-01,10.20.0.41,Windows Server 2019,production,true,IT,high,microsoft,exchange_server,15.1.2176.2
+fw-edge-01,10.20.0.1,PAN-OS 10.2,production,true,Network,critical,paloaltonetworks,pan-os,10.2.6
+file-xfer-01,10.20.2.51,Windows Server 2022,production,false,IT,medium,progress,moveit_transfer,2023.0.1
+lb-edge-01,10.20.0.2,Ubuntu 22.04,production,true,Network,high,nginx,nginx,1.24.0

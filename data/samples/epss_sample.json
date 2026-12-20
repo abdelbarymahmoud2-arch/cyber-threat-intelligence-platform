@@ -1,0 +1,47 @@
+{
+  "source": "epss",
+  "model_version": "v2025.03.14",
+  "score_date": "2026-12-20T00:00:00+0000",
+  "scores": [
+    {
+      "cve": "CVE-2021-44228",
+      "epss": 0.97451,
+      "percentile": 0.99987
+    },
+    {
+      "cve": "CVE-2021-45046",
+      "epss": 0.94312,
+      "percentile": 0.99891
+    },
+    {
+      "cve": "CVE-2022-22965",
+      "epss": 0.94118,
+      "percentile": 0.99872
+    },
+    {
+      "cve": "CVE-2024-3400",
+      "epss": 0.94371,
+      "percentile": 0.99895
+    },
+    {
+      "cve": "CVE-2023-34362",
+      "epss": 0.95312,
+      "percentile": 0.99941
+    },
+    {
+      "cve": "CVE-2022-1388",
+      "epss": 0.93207,
+      "percentile": 0.99844
+    },
+    {
+      "cve": "CVE-2021-26855",
+      "epss": 0.94104,
+      "percentile": 0.99869
+    },
+    {
+      "cve": "CVE-2023-44487",
+      "epss": 0.60341,
+      "percentile": 0.98123
+    }
+  ]
+}
