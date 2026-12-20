@@ -241,7 +241,7 @@ dags/                  Airflow DAG
 dashboard/             Streamlit app
 data/samples/          sample payloads used by --sample and by the tests
 tests/                 unit tests
-docs/                  architecture, data model, scoring, Power BI, Arabic walkthrough
+docs/                  architecture, data model, scoring, Power BI, walkthrough
 ```
 
 ## Honest limitations
