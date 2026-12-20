@@ -82,9 +82,11 @@ docker compose --profile airflow up -d
 The DAG calls the same functions as the CLI: one build task and one data-quality
 gate.
 
-## What a run produces
+## What a sample run produces
 
-From the bundled sample payloads (8 CVEs, 6 of them in KEV, 8 hosts):
+**Everything in this section is a sample run**: the bundled payloads in
+`data/samples/` against a local PostgreSQL 16 instance. It is demo output, not
+live feeds, production data or operational activity.
 
 ```
 silver.cve                     8
@@ -100,7 +102,7 @@ gold.fact_asset_posture        6      day x asset, roll-up
 gold.alert                    13      dry-run records at or above 85
 ```
 
-The highest-scoring exposure in the sample:
+The highest-scoring exposure in that sample run:
 
 | asset | CVE | product | version | score |
 | --- | --- | --- | --- | --- |
@@ -200,15 +202,19 @@ python -m cti.pipeline run --sources nvd   # one source only
 python -m cti.pipeline score --cve ...     # explain a single score
 python -m cti.pipeline status              # row counts per layer
 python -m cti.pipeline check               # data-quality gate
-pytest -q                                  # 34 tests (33 need no database)
+pytest -q                                  # 33 unit tests, no database needed
 ```
 
 ## Tests
 
 ```
 $ pytest -q
-34 passed
+33 passed, 1 skipped
 ```
+
+The 33 run without a database. The one that skips is a dashboard smoke test: it
+renders the Streamlit app headlessly and only runs when a built warehouse is
+reachable (`DATABASE_URL` set).
 
 The tests cover the parts that are easy to get quietly wrong: the score
 arithmetic and band boundaries, version comparison at range boundaries
